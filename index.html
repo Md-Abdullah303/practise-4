@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <!-- awesome cdn  -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+
+    <!-- tailwind css  -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+        @import url('https://fonts.googleapis.com/css2?family=Lobster&display=swap');
+
+        * {
+            font-family: "Inter", sans-serif;
+            box-sizing: border-box;
+        }
+        html{
+            scroll-behavior: smooth;
+        }
+        .lobster{
+            font-family: "Lobster", sans-serif;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- banner section  -->
+    <section>
+        <!-- section container  -->
+        <div
+            class="bg-[#FAFAFA]  h-screen flex items-center p-8 sm:p-36 bg-[url(./images/header_bg.png)] bg-no-repeat bg-position-[bottom_right] ">
+            <!-- section tital  -->
+            <div class="space-y-2 sm:space-y-5">
+                <h1 class="text-[35px] sm:text-[65px] text-[#121212]">Let’s Help <br>Those Who Are <br>More In Need</h1>
+                <p class="text-[#707070] w-[95%] sm:w-[50%] leading-7">Lorem ipsum dolor sit amet, usu cu esse possit
+                    referrentur, at eam falli deterruisset. No duo populo animal noluisse, enim</p>
+                <div class="btn-grp flex items-center flex-col sm:flex-row gap-3 mt-15">
+                    <button
+                        class=" bg-[#FF5959] hover:bg-[#ff3838] text-[#FFFFFF] cursor-pointer px-3 py-4 rounded-[5px] font-semibold text-[20px]  "><a href="#donate-now">Donate
+                        Now</a></button>
+                    <button
+                        class=" text-[#707070] border border-[#707070] hover:border-[#8a8a8a] hover:text-[#8a8a8a] px-3 py-4 rounded-[5px] font-semibold text-[20px]  cursor-pointer"><i
+                            class="fa-solid fa-play"></i> <a href="#watch">Watch Video</a></button>
+                </div>
+            </div>
+
+            <!-- section img  -->
+            <div class="banner-img absolute bottom-0 right-60 w-100 hidden sm:inline-block">
+                <img class="w-full" src="./images/givemedonat-removebg-preview.png" alt="">
+            </div>
+        </div>
+    </section>
+
+    <!-- to day donnat  -->
+    <section id="donate-now" class="w-[90%] sm:w-[60%] mx-auto py-[110px] space-y-10">
+        <!-- section heading  -->
+        <div class="space-y-5 text-center">
+            <h1 class="text-[45px] font-bold text-[#121212]">Donate Today</h1>
+            <p class="text-[18px] leading-7 text-[#707070]">Lorem ipsum dolor sit amet, usu cu esse possit referrentur,
+                at eam falli deterruisset. No duo populo animal noluisse, enim</p>
+        </div>
+
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 ">
+            <div class="bg-[#fdefa1] px-5 py-7 flex justify-center items-center rounded-xl">
+                <p class="text-[#707070] font-bold text-[30px]">100tk</p>
+            </div>
+            <div class="bg-[#ffc4c4] border-2 border-[#fa4a4a] px-5 py-7 flex justify-center items-center rounded-xl">
+                <p class="text-[#707070] font-bold text-[30px]">200tk</p>
+            </div>
+            <div class="bg-[#fdefa1] px-5 py-7 flex justify-center items-center rounded-xl">
+                <p class="text-[#707070] font-bold text-[30px]">100tk</p>
+            </div>
+            <div class="bg-[#fdefa1] px-5 py-7 flex justify-center items-center rounded-xl">
+                <p class="text-[#707070] font-bold text-[30px]">100tk</p>
+            </div>
+        </div>
+
+        <div class="flex flex-col items-center space-y-5">
+            <p class="text-[#777777]">Other Amount(Taka)</p>
+            <hr class="text-[#777777] w-[90%] border">
+            <button
+                class=" bg-[#FF5959] hover:bg-[#ff3838] text-[#FFFFFF] cursor-pointer px-3 py-4 rounded-[5px] font-semibold text-[20px]  ">Donate
+                Now</button>
+        </div>
+    </section>
+
+
+    <!-- donet plan  -->
+    <section class="w-[90%] sm:w-[70%] mx-auto space-y-10">
+        <!-- section heading  -->
+        <div class="space-y-5 text-center">
+            <h1 class="text-[35px] sm:text-[45px] font-bold text-[#121212]">Our Donate Plan</h1>
+            <p class="text-[18px] leading-7 text-[#707070]">Lorem ipsum dolor sit amet, usu cu esse possit referrentur,
+                at eam falli deterruisset. No duo populo animal noluisse, enim</p>
+        </div>
+
+
+
+        <!-- donet container  -->
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+            <div class="bg-[#4f9da61a] px-6 py-12 rounded-xl space-y-3">
+                <!-- this section img  -->
+                <div class="">
+                    <img class="text-[#777777]" src="./icons/food.png" alt="">
+                </div>
+
+                <!-- this section text  -->
+                <h1 class=" font-extrabold text-xl">Food for a family</h1>
+                <p class="text-[16px] text-[#777777]">Amet minim mollit non deserunt ullamco est sit aliqua dolor do
+                    amet sint. Velit officia consequat duis enim velit mollit.</p>
+            </div>
+            <div class="bg-[#4f9da61a] px-6 py-12 rounded-xl space-y-3">
+                <!-- this section img  -->
+                <div class="">
+                    <img class="text-[#777777]" src="./icons/shelter.png" alt="">
+                </div>
+
+                <!-- this section text  -->
+                <h1 class=" font-extrabold text-xl">Shelter for a family</h1>
+                <p class="text-[16px] text-[#777777]">Amet minim mollit non deserunt ullamco est sit aliqua dolor do
+                    amet sint. Velit officia consequat duis enim velit mollit.</p>
+            </div>
+            <div class="bg-[#4f9da61a] px-6 py-12 rounded-xl space-y-3">
+                <!-- this section img  -->
+                <div class="">
+                    <img class="text-[#777777]" src="./icons/Frame-1.png" alt="">
+                </div>
+
+                <!-- this section text  -->
+                <h1 class=" font-extrabold text-xl">Education for a child</h1>
+                <p class="text-[16px] text-[#777777]">Amet minim mollit non deserunt ullamco est sit aliqua dolor do
+                    amet sint. Velit officia consequat duis enim velit mollit.</p>
+            </div>
+        </div>
+
+    </section>
+
+
+
+
+    <!-- no more homaless section  -->
+    <section class="w-[90%] sm:w-[70%] mx-auto pt-[50px] sm:pt-[100px] space-y-10 grid grid-cols-1 sm:grid-cols-2 items-center gap-10">
+        <!-- this section text  -->
+        <div class="space-y-6 p-3">
+            <h1 class=" font-extrabold text-3xl">No More Homeless, <br>No More Hunger</h1>
+            <p class="text-[18px] leading-7 text-[#777777]">Lorem ipsum dolor sit amet, usu cu esse possit referrentur,
+                at eam falli deterruisset. No duo populo animal noluisse, enim</p>
+            <p class="text-[18px] leading-7 text-[#777777]">Lorem ipsum dolor sit amet, usu cu esse possit referrentur,
+                at eam falli deterruisset.</p>
+            <button
+                class="bg-[#FF5959] hover:bg-[#ff3838] text-[#FFFFFF] cursor-pointer px-3 py-4 rounded-[5px] font-semibold text-[20px]  "">How to Contribute?</button>
+        </div>
+
+        <!-- this section img  -->
+         <div class=" shadow-2xl rounded-xl ">
+            <img class=" w-full rounded-xl " src=" ./images/donation2.jpg" alt="">
+        </div>
+    </section>
+
+
+
+    <!-- no more homaless section  part-2 -->
+    <section class="w-[90%] sm:w-[70%] mx-auto py-[50px] sm:py-[100px]  space-y-10 grid grid-cols-1 sm:grid-cols-2 items-center  gap-10">
+        <!-- this section img  -->
+        <div class="shadow-2xl rounded-xl ">
+            <img class="w-full rounded-xl " src="./images/donation3.jpg" alt="">
+        </div>
+
+
+        <!-- this section text  -->
+        <div class="space-y-6 p-3">
+            <h1 class=" font-extrabold text-3xl">Give Someone’s Life <br>By Giving Of Yours</h1>
+            <p class="text-[18px] leading-7 text-[#777777]">Lorem ipsum dolor sit amet, usu cu esse possit referrentur,
+                at eam falli deterruisset. No duo populo animal noluisse, enim</p>
+            <p class="text-[18px] leading-7 text-[#777777]">Lorem ipsum dolor sit amet, usu cu esse possit referrentur,
+                at eam falli deterruisset.</p>
+            <button
+                class="bg-[#FF5959] hover:bg-[#ff3838] text-[#FFFFFF] cursor-pointer px-3 py-4 rounded-[5px] font-semibold text-[20px]  ">How
+                to Contribute?</button>
+        </div>
+    </section>
+
+    <!-- get my updates  -->
+    <section id="watch" class="w-[90%] sm:w-[70%] mx-auto pb-[90px] space-y-10">
+        <!-- section heading  -->
+        <div class=" space-y-5 text-center">
+            <h1 class="text-[35px] sm:text-[45px] font-bold text-[#121212]">Get My Updates</h1>
+            <p class="text-[14px] sm:text-[18px] leading-7 text-[#707070]">Lorem ipsum dolor sit amet, usu cu esse possit referrentur,
+                at eam falli deterruisset. No duo populo animal noluisse, enim</p>
+        </div>
+
+        <div class="bg-[#FFF4D6]">
+            <div class="flex items-center justify-center py-20">
+                <input class="bg-[#D9D9D9] w-40 sm:w-120 rounded-bl-xl rounded-tl-xl text-[#AA9F9F] py-2 px-3.5 text-[20px] outline-none" type="text emil"
+                    placeholder="Email">
+                <button
+                    class="bg-[#FF5959] hover:bg-[#ff3838] text-[#FFFFFF] cursor-pointer px-2 py-2 text-[20px] rounded-br-xl rounded-tr-xl ">Subscribe</button>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-[#0B0D17] w-full py-10 flex items-center justify-center">
+        <div class=" flex flex-col items-center gap-2">
+            <h1 class=" lobster text-[#FF5959] text-xl sm:text-3xl">Be Humble</h1>
+            <p class="text-[#acacac] text-[8px] sm:text-[10px]">I'm gonna do it</p>
+        </div>
+    </footer>
+</body>
+
+</html>
